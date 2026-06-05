@@ -1,0 +1,12 @@
+# Domain thresholds for verity-check — tuned for SUPERVISED ML classification.
+# (verity's defaults are tuned for trading/quant edges, where >0.65 accuracy is auto-suspect.
+#  ML classifiers legitimately hit high accuracy, so we raise that bar and lean on the other
+#  hygiene checks: real sample, out-of-sample, leakage, and lift over the base rate.)
+thresholds:
+  suspicious_accuracy: 0.999      # don't auto-suspect a high accuracy on a classifier
+  hard_min_sample: 100            # below this, a metric is noise (CRITICAL)
+  min_sample: 500                 # below this, it's thin (HIGH)
+  min_lift: 0.02                  # accuracy must beat the base rate by >=2 points to count
+  require_out_of_sample: true     # held-out / test-set evaluation required
+  min_z: 2.0
+facts: []
