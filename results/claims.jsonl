@@ -1,2 +1,3 @@
 {"name": "sentiment-clf v2 (test)", "accuracy": 0.873, "sample_size": 5000, "out_of_sample": true, "leakage_checked": true, "base_rate": 0.51, "text": "held-out test set; binary; beats the 0.51 majority baseline; no leakage"}
 {"name": "intent-router v1 (test)", "accuracy": 0.942, "sample_size": 3200, "out_of_sample": true, "leakage_checked": true, "base_rate": 0.34, "text": "held-out test set; 8-class; strong lift over the 0.34 majority class"}
+{"name": "fraud-detector v3 (offline)", "accuracy": 0.985, "sample_size": 90, "out_of_sample": false, "base_rate": 0.98, "text": "98.5% accuracy on the offline eval; ship it?"}
